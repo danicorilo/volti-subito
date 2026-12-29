@@ -1,0 +1,5 @@
+sounddevice==0.5.6
+numpy==2.5.5
+librosa==1.1.0
+music21==10.5.3
+verovio==6.5.0
